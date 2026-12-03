@@ -24,7 +24,7 @@ instruction from the repository owner overrides both.
 | Lint (frontend) | `cd frontend && npm run lint` |
 | Build (frontend) | `cd frontend && npm run build` |
 | Run locally (frontend) | `cd frontend && npm run dev` |
-| Markdown | `npx -y markdownlint-cli "**/*.md" --ignore node_modules` |
+| Markdown (only the files you changed) | `npx -y markdownlint-cli --disable MD013 -- FILE.md` |
 
 ## Making changes
 
